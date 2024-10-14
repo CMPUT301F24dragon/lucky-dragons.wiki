@@ -15,17 +15,68 @@ This storyboard shows the workflow a user would use to sign up to attend an even
 ![User Storyboard 1](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/ellis/doc/ui/user-storyboard1.png)
 
 ## User Storyboard 2
+
 ### User Stories Shown:
 
 ### Diagram:
 
 ## User Storyboard 3
+
 ### User Stories Shown:
 
 ### Diagram:
 
 ## User Storyboard 4
+This storyboard shows a user joining the waitlist for an event and then leaving the waitlist.
 ### User Stories Shown:
 * US 01.01.02 As an entrant, I want to leave the waiting list for a specific event
 ### Diagram:
 ![User Storyboard 4](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/ellis/doc/ui/user-storyboard4.png)
+
+## Organizer Storyboard 1
+
+### User Stories Shown:
+
+### Diagram:
+
+## Organizer Storyboard 2
+
+### User Stories Shown:
+
+### Diagram:
+
+## Organizer Storyboard 3
+
+### User Stories Shown:
+
+### Diagram:
+
+## Organizer Storyboard 4
+
+### User Stories Shown:
+
+### Diagram:
+
+## Admin Storyboard 1
+
+### User Stories Shown:
+
+### Diagram:
+
+## Admin Storyboard 2
+
+### User Stories Shown:
+
+### Diagram:
+
+## Admin Storyboard 3
+
+### User Stories Shown:
+
+### Diagram:
+
+## Admin Storyboard 4
+
+### User Stories Shown:
+
+### Diagram:
