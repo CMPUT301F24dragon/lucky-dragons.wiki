@@ -4,3 +4,7 @@
 | ---------------- | ------------- |
 | Responsibilities | Collaborators |
 |                  |               |
+
+| Details |
+| ---------------- | 
+| fjdsjklfs | 
