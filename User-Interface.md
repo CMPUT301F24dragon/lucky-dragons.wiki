@@ -39,9 +39,10 @@ This storyboard shows a user joining the waitlist for an event and then leaving 
 ![User Storyboard 4](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/user-storyboard4.png)
 
 ### User Storyboard 5
-
+This storyboard shows a user opening the notification that they lost the lottery and later on they get selected when a spot opened up and they open that notification.
 ### User Stories Shown:
-
+* US 01.05.01 As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up
+* US 01.04.02 As an entrant I want to receive notification of not chosen on the app (when I "lose" the lottery)
 ### Diagram:
 ![User Storyboard 5](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/user_storyboard_5.png)
 
