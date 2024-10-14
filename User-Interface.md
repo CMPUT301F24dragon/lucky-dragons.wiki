@@ -72,39 +72,39 @@ Clicking the notification button brings up a notification dialog. The organizer 
 ## Administrator
 When an administrator views their profile, they are shown their personal information at the top (just like the user and organizer profiles). Below, they have several buttons to perform administrative tasks. They can view all the events in the system, view all the profiles in the system, view all the images in the system, and view all the facilities in the system.
 
-INSERT ADMINISTRATOR PROFILE PAGE
+![Admin Profile Page](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/admin-profile-page.png)
 
 If the administrator clicks "View Events", they are brought to a page that allows them to browse all the events in the system. There is a search function to allow them to find events. Clicking on an event will bring them to its event page.
 
-INSERT ADMINISTRATOR BROWSE EVENTS PAGE
+![Admin Browse Events Page](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/admin-browse-events-page.png)
 
 The administrator event page shows the basic event details. There is a button allowing them to delete the event if they wish.
 
-INSERT ADMINISTRATOR EVENT PAGE
+![Admin Event Page](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/admin-event-page.png)
 
 If the administrator clicks "Browse Profiles", they are brought to a page that allows them to browse all the profiles in the system.
  
-INSERT ADMINISTRATOR BROWSE PROFILES PAGE
+![Admin Browse Profiles Page](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/admin-browse-profiles-page.png)
 
 Clicking on a profile brings up a pop-up that displays the profile information for that user. A delete button allows the administrator to delete a profile if they wish.
 
-INSERT ADMINISTRATOR VIEW PROFILE DIALOG
+![Admin View Profile Dialog](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/admin-view-profile-dialog.png)
 
 If the administrator clicks "Browse Images", they are brought to a page that allows them to browse all the images in the system. 
 
-INSERT ADMINISTRATOR BROWSE IMAGES PAGE
+![Admin Browse Images Page](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/admin-browse-images-page.png)
 
 Clicking on a profile brings up a pop-up that displays a larger version of the image. A delete button allows the administrator to delete an image if they wish.
 
-INSERT ADMINISTRATOR IMAGE DIALOG
+![Admin Image Dialog](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/admin-image-dialog.png)
 
 If the administrator clicks "Browse Facilities", they are brought to a page that allows them to browse all the facilities in the system. A search function allows them to find facilities. Each facility has a delete button.
 
-INSERT ADMINISTRATOR BROWSE FACILITIES PAGE
+![Admin Browse Facilities Page](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/admin-browse-facilities.png)
 
 Clicking on the delete button for a facility brings up a confirmation dialog for the deletion of that facility.
 
-INSERT ADMINISTRATOR FACILITY DELETE DIALOG
+![Admin Delete Facility Dialog](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/admin-facility-delete-dialog.png)
 
 # Storyboards
 Some storyboards show user stories that have already been demonstrated in previous storyboards. For example, User Storyboard 4 shows US 01.01.01 (As an entrant, I want to join the waiting list for a specific event), US 01.06.01 (As an entrant I want to view event details within the app by scanning the promotional QR code), and a couple other user stories that were already shown in User Storyboard 1. For conciseness and simplicity, redundant user stories that were already shown in previous storyboards were omitted from later storyboards. So, User Storyboard 4 only lists US 01.01.02 (As an entrant, I want to leave the waiting list for a specific event) despite showing several other previously mentioned user stories as well.
