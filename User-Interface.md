@@ -90,7 +90,7 @@ Clicking on a profile brings up a pop-up that displays the profile information f
 
 ![Admin View Profile Dialog](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/admin-view-profile-dialog.png)
 
-If the administrator clicks "Browse Images", they are brought to a page that allows them to browse all the images in the system. 
+If the administrator clicks "View Images", they are brought to a page that allows them to browse all the images in the system. 
 
 ![Admin Browse Images Page](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/admin-browse-images-page.png)
 
@@ -98,7 +98,7 @@ Clicking on a profile brings up a pop-up that displays a larger version of the i
 
 ![Admin Image Dialog](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/admin-image-dialog.png)
 
-If the administrator clicks "Browse Facilities", they are brought to a page that allows them to browse all the facilities in the system. A search function allows them to find facilities. Each facility has a delete button.
+If the administrator clicks "View Facilities", they are brought to a page that allows them to browse all the facilities in the system. A search function allows them to find facilities. Each facility has a delete button.
 
 ![Admin Browse Facilities Page](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/admin-browse-facilities.png)
 
