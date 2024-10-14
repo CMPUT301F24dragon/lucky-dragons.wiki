@@ -37,36 +37,37 @@ When a user opens the app for the first time, they will be brought to a sign-up 
 ## Organizer Profile
 When an organizer views their profile, they will see their personal information (name, email, and phone number) at the top of the screen. There is an edit box that will allow them to make changes as they choose. Below, they will see a list of their events with a button to add another. At the bottom, their facility is displayed. An edit button allows them to edit their facility profile if they choose.
 
-INSERT ORGANIZER PROFILE
+![Organizer Profile Page](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/organizer-profile-page.png)
 
 If the organizer clicks the edit facility button, a dialog is brought up allowing them to change their facility details.
 
-INSERT EDIT FACILITY DIALOG
+![Organizer Edit Facility Dialog](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/organizer-facility-edit-dialog.png)
+
 
 ## Organizer Event Pages
 When an organizer wants to create an event, they are brought to a dialog allowing them to input the details for their new event. They can enter the event name, waitlist capacity (optional), and attendee limit. The facility is set to the organizer's facility as set on their profile. They can upload an event poster and enable or disable whether to send notifications for their event. They also must set the date and time for their event. Clicking date or time will bring up an input box allowing them to enter their date and time. See organizer storyboard 1.
 
-INSERT ORGANIZER CREATE EVENT DIALOG
+![Organizer Create Event Dialog](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/organizer-event-create-dialog.png)
 
 Once the event has been created, the organizer will see an event page with the event details, an edit button, and a display of the waitlist. If the waitlist is empty, a message is shown saying that nobody has signed up yet and encouraging the organizer to share the QR code for their event with potential attendees. If the waitlist is not empty, the names of those on the waitlist will be shown.
 
-INSERT ORGANIZER EVENT PAGE EMPTY WAITLIST
+![Organizer Event Page: Empty Waitlist](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/organizer-event-emptywaitlist-page.png)
 
 On the event page, the organizer can click the share button (top right corner, next to the event name) to view the QR code generated for their event. They can save it to their phone in order to share it on website, social media, or other channels.
 
-INSERT ORGANIZER EVENT PAGE WITH QR CODE
+![Organizer Event Page: QR Code](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/organizer-event-qrcode-page.png)
 
 The organizer can send custom notifications to entrants. Once users have signed up for the waitlist, there will be a notification button in the bottom right corner of the event page.
 
-INSERT ORGANIZER EVENT PAGE NONEMPTY WAITLIST
+![Organizer Event Page: Nonempty Waitlist](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/organizer-event-nonemptywaitlist-page.png)
 
 After the lottery has been conducted, the event page will show four types of entrants. Attendees are those that were selected and have accepted their invitations. Pending are those that were selected but have not yet responded to their invitations. Waitlisted are those who were not selected and remain on the waitlist. If some of the pending entrants cancel, they may have another chance to be selected to attend. Cancelled are those that declined the invitation or were cancelled by the organizer.
 
-INSERT ORGANIZER EVENT PAGE AFTER LOTTERY
+![Organizer Event Page: After Lottery](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/organizer-event-afterlottery-page.png)
 
 Clicking the notification button brings up a notification dialog. The organizer can enter the notification title and body text. They can select the group (e.g. attendees, waitlistees, cancelled entrants) to send the notification to. If the event is still in the waitlist stage (the lottery has not been conducted yet), the only eligible group will be waitlistees (there are no attendees or cancelled entrants yet), so no other choice will be given.
 
-INSERT ORGANIZER NOTIFICATION DIALOG
+![Organizer Create Notification](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/organizer-notification-dialog.png)
 
 ## Administrator
 When an administrator views their profile, they are shown their personal information at the top (just like the user and organizer profiles). Below, they have several buttons to perform administrative tasks. They can view all the events in the system, view all the profiles in the system, view all the images in the system, and view all the facilities in the system.
