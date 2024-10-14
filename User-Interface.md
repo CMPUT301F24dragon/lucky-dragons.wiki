@@ -34,28 +34,44 @@ This storyboard shows a user joining the waitlist for an event and then leaving 
 ![User Storyboard 4](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/ellis/doc/ui/user-storyboard4.png)
 
 ## Organizer Storyboard 1
-
+This storyboard shows the workflow an organizer would use to create a new event.
 ### User Stories Shown:
-
+* US 02.01.01 As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app
+* US 02.03.01 As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list
+* US 02.04.01 As an organizer I want to upload an event poster to provide visual information to entrants
+* US 02.01.02 As an organizer I want to store hash data of the generated QR code in my database
 ### Diagram:
+![Organizer Storyboard 1](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/ellis/doc/ui/organizer-storyboard1.png)
 
 ## Organizer Storyboard 2
-
+This storyboard shows a workflow an organizer might use to manage their event.
 ### User Stories Shown:
-
+* US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list
+* US 02.05.01 As an organizer I want to send a notification to chosen entrants to sign up for events
+* US 02.05.03 As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation
+* US 02.06.01 As an organizer I want to view a list of all chosen entrants who are invited to apply
+* US 02.06.02 As an organizer I want to see a list of all the cancelled entrants
+* US 02.06.03 As an organizer I want to see a final list of entrants who enrolled for the event
+* US 02.06.04 As an organizer I want to cancel entrants that did not sign up for the event
+* US 02.07.01 As an organizer I want to send notifications to all entrants on the waiting list
+* US 02.07.02 As an organizer I want to send notifications to all selected entrants
+* US 02.07.03 As an organizer I want to send a notification to all cancelled entrants
 ### Diagram:
+![Organizer Storyboard 2](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/ellis/doc/ui/organizer-storyboard2.png)
 
 ## Organizer Storyboard 3
-
+This workflow shows an organizer editing their facility.
 ### User Stories Shown:
-
+* US 02.01.03 As an organizer, I want to create and manage my facility profile
 ### Diagram:
+![Organizer Storyboard 3](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/ellis/doc/ui/organizer-storyboard3.png)
 
 ## Organizer Storyboard 4
-
+This workflow shows an organizer updating the event poster for one of their events.
 ### User Stories Shown:
-
+* US 02.04.02 As an organizer I want to update an event poster to provide visual information to entrants
 ### Diagram:
+![Organizer Storyboard 4](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/ellis/doc/ui/organizer-storyboard4.png)
 
 ## Admin Storyboard 1
 
