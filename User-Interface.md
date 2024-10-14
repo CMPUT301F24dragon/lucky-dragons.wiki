@@ -1,4 +1,109 @@
 # UI
+# Major Pages and Dialogs
+## User Event Pages
+When a user views an event while its waitlist is open, they will see the event details (event name, facility, date/time, and organizer). The waitlist capacity (which may be set to no limit), attendee capacity, and current waitlist size is also shown. Buttons allow them to view the event poster or to sign up for the waitlist.
+
+INSERT USER EVENT PAGE OPEN
+
+When the user views an event that they are on the waitlist for, they see a similar page, but the "Sign Up" button becomes a "Cancel" button. This button allows a user to leave the waitlist.
+
+INSERT USER EVENT PAGE WAITLISTED
+
+If a user is selected in the lottery, they will be given a choice to accept or decline the invitation. This choice is presented as two buttons on the event page.
+
+INSERT USER EVENT PAGE CHOICE
+
+If the user has accepted an invitation to an event, they see a confirmation that they are attending the event, the current attendee count, and the attendee capacity. They still have the option to view the event poster if they wish.
+
+INSERT USER EVENT PAGE ATTENDING
+
+If the user is not attending an event and the opportunity to sign up for the waitlist has passed, they see a message telling them that the waitlist has closed and encouraging them to find another event to sign up for.
+
+INSERT USER EVENT CLOSED
+
+## User Profile
+When a user views their profile, they see their personal information (name, email, and phone number) at the top of the screen. There is an edit button that will allow them to make changes if they choose. Below, they can see the events for which they have accepted invitations to attend, the events for which they are currently on the waitlist, and the events that they have attended in the past. The waitlisted events have a "X" button that will allow the user to leave the waitlist for an event from their profile. Clicking on an event will bring the user to its event page.
+
+INSERT USER PROFILE MAIN
+
+If a user wishes to edit their profile, they can click the edit button to bring up an edit dialog. They can change their name, email, and phone number. They can upload a new profile picture or remove their current one. They can also enable or disable app notifications.
+
+INSERT USER PROFILE EDIT DIALOG
+
+When a user opens the app for the first time, they will be brought to a sign-up page to set their personal information. This page is similar to the profile edit dialog. They can enter their name, email, and phone number. Phone number is an optional field. They can set their profile image and notification preference. After this initial sign-up, the user will be automatically logged in based on their device details.
+
+INSERT USER SIGN UP PAGE
+
+## Organizer Profile
+When an organizer views their profile, they will see their personal information (name, email, and phone number) at the top of the screen. There is an edit box that will allow them to make changes as they choose. Below, they will see a list of their events with a button to add another. At the bottom, their facility is displayed. An edit button allows them to edit their facility profile if they choose.
+
+INSERT ORGANIZER PROFILE
+
+If the organizer clicks the edit facility button, a dialog is brought up allowing them to change their facility details.
+
+INSERT EDIT FACILITY DIALOG
+
+## Organizer Event Pages
+When an organizer wants to create an event, they are brought to a dialog allowing them to input the details for their new event. They can enter the event name, waitlist capacity (optional), and attendee limit. The facility is set to the organizer's facility as set on their profile. They can upload an event poster and enable or disable whether to send notifications for their event. They also must set the date and time for their event. Clicking date or time will bring up an input box allowing them to enter their date and time. See organizer storyboard 1.
+
+INSERT ORGANIZER CREATE EVENT DIALOG
+
+Once the event has been created, the organizer will see an event page with the event details, an edit button, and a display of the waitlist. If the waitlist is empty, a message is shown saying that nobody has signed up yet and encouraging the organizer to share the QR code for their event with potential attendees. If the waitlist is not empty, the names of those on the waitlist will be shown.
+
+INSERT ORGANIZER EVENT PAGE EMPTY WAITLIST
+
+On the event page, the organizer can click the share button (top right corner, next to the event name) to view the QR code generated for their event. They can save it to their phone in order to share it on website, social media, or other channels.
+
+INSERT ORGANIZER EVENT PAGE WITH QR CODE
+
+The organizer can send custom notifications to entrants. Once users have signed up for the waitlist, there will be a notification button in the bottom right corner of the event page.
+
+INSERT ORGANIZER EVENT PAGE NONEMPTY WAITLIST
+
+After the lottery has been conducted, the event page will show four types of entrants. Attendees are those that were selected and have accepted their invitations. Pending are those that were selected but have not yet responded to their invitations. Waitlisted are those who were not selected and remain on the waitlist. If some of the pending entrants cancel, they may have another chance to be selected to attend. Cancelled are those that declined the invitation or were cancelled by the organizer.
+
+INSERT ORGANIZER EVENT PAGE AFTER LOTTERY
+
+Clicking the notification button brings up a notification dialog. The organizer can enter the notification title and body text. They can select the group (e.g. attendees, waitlistees, cancelled entrants) to send the notification to. If the event is still in the waitlist stage (the lottery has not been conducted yet), the only eligible group will be waitlistees (there are no attendees or cancelled entrants yet), so no other choice will be given.
+
+INSERT ORGANIZER NOTIFICATION DIALOG
+
+## Administrator
+When an administrator views their profile, they are shown their personal information at the top (just like the user and organizer profiles). Below, they have several buttons to perform administrative tasks. They can view all the events in the system, view all the profiles in the system, view all the images in the system, and view all the facilities in the system.
+
+INSERT ADMINISTRATOR PROFILE PAGE
+
+If the administrator clicks "View Events", they are brought to a page that allows them to browse all the events in the system. There is a search function to allow them to find events. Clicking on an event will bring them to its event page.
+
+INSERT ADMINISTRATOR BROWSE EVENTS PAGE
+
+The administrator event page shows the basic event details. There is a button allowing them to delete the event if they wish.
+
+INSERT ADMINISTRATOR EVENT PAGE
+
+If the administrator clicks "Browse Profiles", they are brought to a page that allows them to browse all the profiles in the system.
+ 
+INSERT ADMINISTRATOR BROWSE PROFILES PAGE
+
+Clicking on a profile brings up a pop-up that displays the profile information for that user. A delete button allows the administrator to delete a profile if they wish.
+
+INSERT ADMINISTRATOR VIEW PROFILE DIALOG
+
+If the administrator clicks "Browse Images", they are brought to a page that allows them to browse all the images in the system. 
+
+INSERT ADMINISTRATOR BROWSE IMAGES PAGE
+
+Clicking on a profile brings up a pop-up that displays a larger version of the image. A delete button allows the administrator to delete an image if they wish.
+
+INSERT ADMINISTRATOR IMAGE DIALOG
+
+If the administrator clicks "Browse Facilities", they are brought to a page that allows them to browse all the facilities in the system. A search function allows them to find facilities. Each facility has a delete button.
+
+INSERT ADMINISTRATOR BROWSE FACILITIES PAGE
+
+Clicking on the delete button for a facility brings up a confirmation dialog for the deletion of that facility.
+
+INSERT ADMINISTRATOR FACILITY DELETE DIALOG
 
 # Storyboards
 Some storyboards show user stories that have already been demonstrated in previous storyboards. For example, User Storyboard 4 shows US 01.01.01 (As an entrant, I want to join the waiting list for a specific event), US 01.06.01 (As an entrant I want to view event details within the app by scanning the promotional QR code), and a couple other user stories that were already shown in User Storyboard 1. For conciseness and simplicity, redundant user stories that were already shown in previous storyboards were omitted from later storyboards. So, User Storyboard 4 only lists US 01.01.02 (As an entrant, I want to leave the waiting list for a specific event) despite showing several other previously mentioned user stories as well.
