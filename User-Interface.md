@@ -26,9 +26,9 @@ This storyboard shows the workflow of a user entering personal information and a
 ### Diagram:
 ![User Storyboard 2](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/user_storyboard_2.png)
 ## User Storyboard 3
-
+This storyboard shows the workflow of a user accepting/declining an event invitation after been selected.
 ### User Stories Shown:
-
+* US 01.04.01 As an entrant I want to receive notification when chosen from the waiting list (when I "win" the lottery)
 ### Diagram:
 ![User Storyboard 3](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/user_storyboard_3.png)
 ## User Storyboard 4
