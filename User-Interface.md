@@ -12,7 +12,7 @@ This storyboard shows the workflow a user would use to sign up to attend an even
 * US 01.06.02 As an entrant I want to be able to be sign up for an event by scanning the QR code
 * US 01.07.01 As an entrant, I want to be identified by my device, so that I don't have to use a username and password
 ### Diagram:
-![User Storyboard 1](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/ellis/doc/ui/user-storyboard1.png)
+![User Storyboard 1](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/user-storyboard1.png)
 
 ## User Storyboard 2
 
@@ -31,7 +31,7 @@ This storyboard shows a user joining the waitlist for an event and then leaving 
 ### User Stories Shown:
 * US 01.01.02 As an entrant, I want to leave the waiting list for a specific event
 ### Diagram:
-![User Storyboard 4](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/ellis/doc/ui/user-storyboard4.png)
+![User Storyboard 4](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/user-storyboard4.png)
 
 ## Organizer Storyboard 1
 This storyboard shows the workflow an organizer would use to create a new event.
@@ -41,7 +41,7 @@ This storyboard shows the workflow an organizer would use to create a new event.
 * US 02.04.01 As an organizer I want to upload an event poster to provide visual information to entrants
 * US 02.01.02 As an organizer I want to store hash data of the generated QR code in my database
 ### Diagram:
-![Organizer Storyboard 1](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/ellis/doc/ui/organizer-storyboard1.png)
+![Organizer Storyboard 1](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/organizer-storyboard1.png)
 
 ## Organizer Storyboard 2
 This storyboard shows a workflow an organizer might use to manage their event.
@@ -57,21 +57,21 @@ This storyboard shows a workflow an organizer might use to manage their event.
 * US 02.07.02 As an organizer I want to send notifications to all selected entrants
 * US 02.07.03 As an organizer I want to send a notification to all cancelled entrants
 ### Diagram:
-![Organizer Storyboard 2](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/ellis/doc/ui/organizer-storyboard2.png)
+![Organizer Storyboard 2](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/organizer-storyboard2.png)
 
 ## Organizer Storyboard 3
 This workflow shows an organizer editing their facility.
 ### User Stories Shown:
 * US 02.01.03 As an organizer, I want to create and manage my facility profile
 ### Diagram:
-![Organizer Storyboard 3](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/ellis/doc/ui/organizer-storyboard3.png)
+![Organizer Storyboard 3](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/organizer-storyboard3.png)
 
 ## Organizer Storyboard 4
 This workflow shows an organizer updating the event poster for one of their events.
 ### User Stories Shown:
 * US 02.04.02 As an organizer I want to update an event poster to provide visual information to entrants
 ### Diagram:
-![Organizer Storyboard 4](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/ellis/doc/ui/organizer-storyboard4.png)
+![Organizer Storyboard 4](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/organizer-storyboard4.png)
 
 ## Admin Storyboard 1
 
