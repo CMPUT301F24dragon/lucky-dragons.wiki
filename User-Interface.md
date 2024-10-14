@@ -130,7 +130,7 @@ This storyboard shows the workflow of a user entering personal information and a
 * US 01.03.03 As an entrant I want my profile picture to be deterministically generated from my profile name if I haven't uploaded a profile image yet
 * US 01.04.03 As an entrant I want to opt out of receiving notifications from organizers and admin
 ### Diagram:
-![User Storyboard 2](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/storyboards/user-storyboard2.png)
+![User Storyboard 2](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/storyboards/user-storyboard-2.png)
 ## User Storyboard 3
 This storyboard shows the workflow of a user accepting/declining an event invitation after been selected.
 ### User Stories Shown:
