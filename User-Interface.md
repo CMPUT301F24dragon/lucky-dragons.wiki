@@ -30,7 +30,7 @@ This storyboard shows the workflow of a user entering personal information and a
 ### User Stories Shown:
 
 ### Diagram:
-
+![User Storyboard 3](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/user_storyboard_3.png)
 ## User Storyboard 4
 This storyboard shows a user joining the waitlist for an event and then leaving the waitlist.
 ### User Stories Shown:
