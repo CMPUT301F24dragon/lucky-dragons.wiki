@@ -82,7 +82,7 @@ The administrator event page shows the basic event details. There is a button al
 
 ![Admin Event Page](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/admin-event-page.png)
 
-If the administrator clicks "Browse Profiles", they are brought to a page that allows them to browse all the profiles in the system.
+If the administrator clicks "View Profiles", they are brought to a page that allows them to browse all the profiles in the system.
  
 ![Admin Browse Profiles Page](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/admin-browse-profiles-page.png)
 
