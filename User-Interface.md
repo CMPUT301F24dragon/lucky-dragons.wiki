@@ -65,39 +65,53 @@ This storyboard shows a workflow an organizer might use to manage their event.
 ![Organizer Storyboard 2](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/organizer-storyboard2.png)
 
 ## Organizer Storyboard 3
-This workflow shows an organizer editing their facility.
+This storyboard shows an organizer editing their facility.
 ### User Stories Shown:
 * US 02.01.03 As an organizer, I want to create and manage my facility profile
 ### Diagram:
 ![Organizer Storyboard 3](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/organizer-storyboard3.png)
 
 ## Organizer Storyboard 4
-This workflow shows an organizer updating the event poster for one of their events.
+This storyboard shows an organizer updating the event poster for one of their events.
 ### User Stories Shown:
 * US 02.04.02 As an organizer I want to update an event poster to provide visual information to entrants
 ### Diagram:
 ![Organizer Storyboard 4](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/organizer-storyboard4.png)
 
 ## Admin Storyboard 1
-
+This storyboard shows an administrator browsing events and removing one.
 ### User Stories Shown:
-
+* US 03.01.01 As an administrator, I want to be able to remove events.
+* US 03.04.01 As an administrator, I want to be able to browse events.
 ### Diagram:
+![Admin Storyboard 1](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/admin-storyboard1.png)
 
 ## Admin Storyboard 2
-
+This storyboard shows an administrator browsing profiles and removing one.
 ### User Stories Shown:
-
+* US 03.02.01 As an administrator, I want to be able to remove profiles.
+* US 03.05.01 As an administrator, I want to be able to browse profiles.
 ### Diagram:
+![Admin Storyboard 1](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/admin-storyboard2.png)
 
 ## Admin Storyboard 3
-
+This storyboard shows an administrator browsing images and removing one.
 ### User Stories Shown:
-
+* US 03.03.01 As an administrator, I want to be able to remove images.
+* US 03.06.01 As an administrator, I want to be able to browse images.
 ### Diagram:
+![Admin Storyboard 1](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/admin-storyboard3.png)
 
 ## Admin Storyboard 4
-
+This storyboard shows an administrator removing hashed QR code data for an event.
 ### User Stories Shown:
-
+* US 03.03.02 As an administrator, I want to be able to remove hashed QR code data
 ### Diagram:
+![Admin Storyboard 1](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/admin-storyboard4.png)
+
+## Admin Storyboard 5
+This storyboard shows an administrator removing a facility.
+### User Stories Shown:
+* US 03.07.01 As an administrator I want to remove facilities that violate app policy
+### Diagram:
+![Admin Storyboard 1](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/admin-storyboard5.png)
