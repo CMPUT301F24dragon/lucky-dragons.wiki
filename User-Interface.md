@@ -1,6 +1,7 @@
 # UI
 
 # Storyboards
+Some storyboards show user stories that have already been demonstrated in previous storyboards. For example, User Storyboard 4 shows US 01.01.01 (As an entrant, I want to join the waiting list for a specific event), US 01.06.01 (As an entrant I want to view event details within the app by scanning the promotional QR code), and a couple other user stories that were already shown in User Storyboard 1. For conciseness and simplicity, redundant user stories that were already shown in previous storyboards were omitted from later storyboards. So, User Storyboard 4 only lists US 01.01.02 (As an entrant, I want to leave the waiting list for a specific event) despite showing several other previously mentioned user stories as well.
 ## User Storyboard 1
 This storyboard shows the workflow a user would use to sign up to attend an event.
 ### User Stories Shown:
