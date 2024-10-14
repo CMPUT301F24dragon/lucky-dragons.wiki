@@ -15,7 +15,7 @@ This storyboard shows the workflow a user would use to sign up to attend an even
 ![User Storyboard 1](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/user-storyboard1.png)
 
 ## User Storyboard 2
-
+This storyboard shows the workflow of a user entered personal information, and adding/removing/viewing their profile picture.
 ### User Stories Shown:
 * US 01.02.01 As an entrant, I want to provide my personal information such as name, email and optional phone number in the app
 * US 01.02.02 As an entrant I want to update information such as name, email and contact information on my profile
