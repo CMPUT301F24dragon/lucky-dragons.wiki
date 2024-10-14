@@ -1,6 +1,6 @@
 # CRC
 
-### User
+## User
 
 | User             |               |
 | ---------------- | ------------- |
@@ -11,7 +11,7 @@
 | ---------------- | 
 | fjdsjklfs | 
 
-### Entrant
+## Entrant
 | Entrant             |               |
 | ---------------- | ------------- |
 | Responsibilities | Collaborators |
