@@ -3,36 +3,36 @@
 ## User Event Pages
 When a user views an event while its waitlist is open, they will see the event details (event name, facility, date/time, and organizer). The waitlist capacity (which may be set to no limit), attendee capacity, and current waitlist size is also shown. Buttons allow them to view the event poster or to sign up for the waitlist.
 
-INSERT USER EVENT PAGE OPEN
+![User Event Page: Open](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/user-event-open-page.png)
 
 When the user views an event that they are on the waitlist for, they see a similar page, but the "Sign Up" button becomes a "Cancel" button. This button allows a user to leave the waitlist.
 
-INSERT USER EVENT PAGE WAITLISTED
+![User Event Page: Waitlisted](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/user-event-waitlisted-page.png)
 
 If a user is selected in the lottery, they will be given a choice to accept or decline the invitation. This choice is presented as two buttons on the event page.
 
-INSERT USER EVENT PAGE CHOICE
+![User Event Page: Accept or Decline](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/user-event-choice-page.png)
 
 If the user has accepted an invitation to an event, they see a confirmation that they are attending the event, the current attendee count, and the attendee capacity. They still have the option to view the event poster if they wish.
 
-INSERT USER EVENT PAGE ATTENDING
+![User Event Page: Attending](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/user-event-attending-page.png)
 
 If the user is not attending an event and the opportunity to sign up for the waitlist has passed, they see a message telling them that the waitlist has closed and encouraging them to find another event to sign up for.
 
-INSERT USER EVENT CLOSED
+![User Event Page: Closed](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/user-event-closed-page.png)
 
 ## User Profile
 When a user views their profile, they see their personal information (name, email, and phone number) at the top of the screen. There is an edit button that will allow them to make changes if they choose. Below, they can see the events for which they have accepted invitations to attend, the events for which they are currently on the waitlist, and the events that they have attended in the past. The waitlisted events have a "X" button that will allow the user to leave the waitlist for an event from their profile. Clicking on an event will bring the user to its event page.
 
-INSERT USER PROFILE MAIN
+![User Profile Page](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/user-profile-page.png)
 
 If a user wishes to edit their profile, they can click the edit button to bring up an edit dialog. They can change their name, email, and phone number. They can upload a new profile picture or remove their current one. They can also enable or disable app notifications.
 
-INSERT USER PROFILE EDIT DIALOG
+![User Profile Edit Dialog](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/user-profile-edit-dialog.png)
 
 When a user opens the app for the first time, they will be brought to a sign-up page to set their personal information. This page is similar to the profile edit dialog. They can enter their name, email, and phone number. Phone number is an optional field. They can set their profile image and notification preference. After this initial sign-up, the user will be automatically logged in based on their device details.
 
-INSERT USER SIGN UP PAGE
+![User Sign Up Page](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/user-signup-page.png)
 
 ## Organizer Profile
 When an organizer views their profile, they will see their personal information (name, email, and phone number) at the top of the screen. There is an edit box that will allow them to make changes as they choose. Below, they will see a list of their events with a button to add another. At the bottom, their facility is displayed. An edit button allows them to edit their facility profile if they choose.
