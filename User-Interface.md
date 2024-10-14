@@ -43,7 +43,7 @@ This storyboard shows a user joining the waitlist for an event and then leaving 
 ### User Stories Shown:
 
 ### Diagram:
-![User Storyboard 5](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/user-storyboard_5.png)
+![User Storyboard 5](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/user_storyboard_5.png)
 
 ## Organizer Storyboard 1
 This storyboard shows the workflow an organizer would use to create a new event.
