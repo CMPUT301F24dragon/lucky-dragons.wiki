@@ -19,7 +19,7 @@ This storyboard shows the workflow a user would use to sign up to attend an even
 ### User Stories Shown:
 
 ### Diagram:
-![User Storyboard 2](doc/ui/user_storyboard_2.png)
+![User Storyboard 2](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/user_storyboard_2.png)
 ## User Storyboard 3
 
 ### User Stories Shown:
