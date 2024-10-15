@@ -117,3 +117,17 @@
 |Details|
 | |
 
+## Attendee List
+|Attendee List| |
+| ---------------- | ------------- |
+| Responsibilities| Collaborators
+|-Stores a list of entrants who have accepted an invitation to the event.|Event|
+|-Adding entrants to the list.| |
+|-Removing entrants from the list.| |
+|-Getting the entrants from the list.| |
+
+|Attendee List|
+|---|
+|Details|
+| |
+
