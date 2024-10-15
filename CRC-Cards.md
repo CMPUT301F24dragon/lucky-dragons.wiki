@@ -73,9 +73,9 @@
 |Event|
 |---|
 |**Details**|
-|-The event will have an attribute for stating if it has been called for a sample or not.|
-|-Will collaborate with the invitee list|
-|-Has a method to check if a user is invited to the event|
+|The event will have an attribute for stating if it has been called for a sample or not.|
+|Will collaborate with the invitee list to handle notifying entrants if they have been sampled.|
+|Has a method to check if a user is invited to the event|
 
 ## Facility
 |Facility| |
