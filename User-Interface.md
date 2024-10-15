@@ -34,6 +34,11 @@ When a user opens the app for the first time, they will be brought to a sign-up 
 
 ![User Sign Up Page](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/user-signup-page.png)
 
+## User Notifications
+After a lottery occurs, selected individuals receive a notification and the next time they open the app a Notification (Accept/Decline) event layout appears. Individuals not selected for the event also receive a notification giving them an update that if spots open they could still get selected.
+![Selected](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/accepted.png)
+![Not Selected](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/pages/rejected.png)
+
 ## Organizer Profile
 When an organizer views their profile, they will see their personal information (name, email, and phone number) at the top of the screen. There is an edit box that will allow them to make changes as they choose. Below, they will see a list of their events with a button to add another. At the bottom, their facility is displayed. An edit button allows them to edit their facility profile if they choose.
 
