@@ -2,13 +2,15 @@
 ## User
 |User| |
 | ---------------- | ------------- |
-| Responsibilities| Collaborators
-|-Stores device ID and basic information like name.|- Entrant, Organizer, Administrator|
+| **Responsibilities**| **Collaborators**
+|Stores device ID and basic information like name.|Entrant |
+|Manages updating user profile information.|Organizer |
+|Allows getting user profile information.|Administrator |
 
 |User|
 |---|
-|Details|
-|-Superclass of Entrant, Organizer, Administrator|
+|**Details**|
+|Superclass of Entrant, Organizer, and Administrator|
 
 ## Entrant
 |Entrant| |
