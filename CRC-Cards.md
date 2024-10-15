@@ -16,12 +16,12 @@
 |Entrant| |
 | ---------------- | ------------- |
 | **Responsibilities**| **Collaborators**
-|Joining/leaving waiting list for an event|Event|
-|Editing personal information (name, email, phone number)| |
-|Uploading/removing profile picture| |
+|Joining/leaving waiting list for an event.|Event|
+|Editing personal information (name, email, phone number).| User |
+|Uploading/removing profile picture.| |
 |Stores a list of events that they have signed up for and a list of events they have accepted.| |
 |Accepting/declining events when chosen to .| |
-|Scanning event QR code| |
+|Scanning event QR code. | |
 
 |Entrant|
 |---|
@@ -32,13 +32,13 @@
 |Organizer| |
 | ---------------- | ------------- |
 | **Responsibilities**| **Collaborators**
-|Creating events|Facility|
-|Creating facilities|Event |
-|Editing facility profile| |
-|Uploading event poster| |
-|Editing event details (max number of entrants, event poster, geolocation requirement, number of people to sample)| |
-|Canceling entrants that did not sign up| |
-|Drawing replacement applicant| |
+|Creating events.|Facility|
+|Creating facilities.|Event |
+|Editing facility profile.|User |
+|Uploading event poster.| |
+|Editing event details (max number of entrants, event poster, geolocation requirement, number of people to sample).| |
+|Canceling entrants that did not sign up.| |
+|Drawing replacement applicant.| |
 
 |Organizer|
 |---|
@@ -49,11 +49,11 @@
 |Administrator| |
 | ---------------- | ------------- |
 | **Responsibilities**| **Collaborators**
-|Removing events|Event |
-|Removing profiles|Organizer |
-|Removing image|Facility |
-|Removing hashed QR code data|Entrant |
-|Removing facilities| |
+|Removing events.|Event |
+|Removing profiles.|Organizer |
+|Removing image.|Facility |
+|Removing hashed QR code data.|Entrant |
+|Removing facilities.| User |
 
 |Administrator|
 |---|
