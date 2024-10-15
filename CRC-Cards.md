@@ -22,6 +22,7 @@
 |Stores a list of events that they have signed up for and a list of events they have accepted.| |
 |Accepting/declining events when chosen to .| |
 |Scanning event QR code. | |
+|Receives notifications from events.| |
 
 |Entrant|
 |---|
@@ -39,6 +40,9 @@
 |Editing event details (max number of entrants, event poster, geolocation requirement, number of people to sample).| |
 |Canceling entrants that did not sign up.| |
 |Drawing replacement applicant.| |
+|Generate QR code for event.| |
+|Send notification to all entrants on event's invitee list.| |
+
 
 |Organizer|
 |---|
