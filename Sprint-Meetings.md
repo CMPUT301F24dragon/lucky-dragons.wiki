@@ -46,4 +46,4 @@ Dylan
 * Upload this file to github
 
 ### User Stories Planned for next week
-None, mostly focused on writing tests for current user stories.
+None, mostly focused on writing tests for current user stories and finalizing first half of project.
