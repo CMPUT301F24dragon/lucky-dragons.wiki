@@ -203,7 +203,7 @@ This storyboard shows an administrator browsing events and removing one.
 * US 03.01.01 As an administrator, I want to be able to remove events.
 * US 03.04.01 As an administrator, I want to be able to browse events.
 ### Diagram:
-![Admin Storyboard 1](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/storyboards/admin-storyboard1.png)
+![Admin Storyboard 1](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/storyboards/admin-storyboard1-updated.png)
 
 ## Admin Storyboard 2
 This storyboard shows an administrator browsing profiles and removing one.
@@ -211,7 +211,7 @@ This storyboard shows an administrator browsing profiles and removing one.
 * US 03.02.01 As an administrator, I want to be able to remove profiles.
 * US 03.05.01 As an administrator, I want to be able to browse profiles.
 ### Diagram:
-![Admin Storyboard 1](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/storyboards/admin-storyboard2.png)
+![Admin Storyboard 1](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/storyboards/admin-storyboard2-updated.png)
 
 ## Admin Storyboard 3
 This storyboard shows an administrator browsing images and removing one.
@@ -226,7 +226,7 @@ This storyboard shows an administrator removing hashed QR code data for an event
 ### User Stories Shown:
 * US 03.03.02 As an administrator, I want to be able to remove hashed QR code data
 ### Diagram:
-![Admin Storyboard 1](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/storyboards/admin-storyboard4.png)
+![Admin Storyboard 1](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/storyboards/admin-storyboard4-updated.png)
 
 ## Admin Storyboard 5
 This storyboard shows an administrator removing a facility.
