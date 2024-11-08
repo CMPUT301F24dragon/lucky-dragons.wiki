@@ -27,7 +27,7 @@ Ahmed
 Dylan
 * No updates!
 
-Action Items:
+### Action Items
 * For UML, can a user be part of multiple EditFacilityDialogFragments? If we have multiple of them open at the same time for example.
 * For UML, can an activity have multiple views open? Does the view need to have 0..* multiplicity?
 * For UML, some of our views do not have a direct relationship with the controller. Do we still need an arrow between them like in the active MVC?
@@ -45,3 +45,5 @@ Action Items:
 * Shouldn’t the entrant be able to see which events they are waitlisted, invited, attending? Not sure if this is a 2nd half user story. (Maybe Ahmed)
 * Upload this file to github
 
+### User Stories Planned for next week
+None, mostly focused on writing tests for current user stories.
