@@ -165,7 +165,7 @@ This storyboard shows the workflow an organizer would use to create a new event.
 * US 02.04.01 As an organizer I want to upload an event poster to provide visual information to entrants
 * US 02.01.02 As an organizer I want to store hash data of the generated QR code in my database
 ### Diagram:
-![Organizer Storyboard 1](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/storyboards/organizer-storyboard1.png)
+![Organizer Storyboard 1](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/storyboards/organizer-storyboard1-updated.png)
 
 ## Organizer Storyboard 2
 This storyboard shows a workflow an organizer might use to manage their event.
@@ -188,14 +188,14 @@ This storyboard shows an organizer editing their facility.
 ### User Stories Shown:
 * US 02.01.03 As an organizer, I want to create and manage my facility profile
 ### Diagram:
-![Organizer Storyboard 3](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/storyboards/organizer-storyboard3.png)
+![Organizer Storyboard 3](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/storyboards/organizer-storyboard3-updated.png)
 
 ## Organizer Storyboard 4
 This storyboard shows an organizer updating the event poster for one of their events.
 ### User Stories Shown:
 * US 02.04.02 As an organizer I want to update an event poster to provide visual information to entrants
 ### Diagram:
-![Organizer Storyboard 4](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/storyboards/organizer-storyboard4.png)
+![Organizer Storyboard 4](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/storyboards/organizer-storyboard4-updated.png)
 
 ## Admin Storyboard 1
 This storyboard shows an administrator browsing events and removing one.
