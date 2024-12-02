@@ -47,3 +47,82 @@ Dylan
 
 ### User Stories Planned for next week
 None, mostly focused on writing tests for current user stories and finalizing first half of project.
+
+## Nov 20
+### Updates
+Tony
+* Plans to finish tests for his user stories: setting up notifications.
+* Setup basic notifications functionality.
+
+Arman
+* Started work on his 4 stories: browsing/removing images, browsing facilities and removing facilities (removes events)
+* Will add tests for these 4 stories and finishing previous unfinished tests
+
+Ellis
+* Added geolocation when users sign up.
+* Organizers can see waiting list.
+* Sampling invitees button.
+* Wrote tests for user stories and will continue finishing his tests and merging his PRs.
+
+Matthew
+* Picked 4 user stories and will finish them this week + tests.
+
+Jerry
+* Plans to do user stories: uploading/editing posters for events, and allowing opt out of notifications + tests.
+
+Ahmed
+* Plan to do 4 user stories: drawing a replacement from the waiting list, sending notifications to selected applicants + tests.
+
+Dylan
+* Make sure to work together on user stories that depend on each other.
+
+### Action Items
+* If an organizer edits facility, it should update the events as well.
+* Fix issues on the Github related to the demo.
+* Removing commented out blocks of code that are not necessary.
+
+### User Stories Planned for next week
+All second half stories.
+
+## Nov 27
+### Updates
+Tony
+* Setup notifications for the app. Store notifications in the database, and whenever the app is opened, it polls to check if any notifications for that user is available, and then displays them then.
+* Tried FCM, but was very unreliable so we scrapped it.
+* Plan to do tests for notifications.
+
+Arman
+* Finished all user stories for admin: removing event poster, removing profile picture, removing facilities, and browsing images.
+* Plan to write tests for admin stories.
+
+Ellis
+* Did lottery scheduling, date validation for add event.
+* Added tests for user stories.
+* Plan to check to make sure all requirements are done and updating Figma.
+
+Matthew
+* Did 2 user stories: display invited and canceled entrants for Organizer viewing the event page. And wrote tests for user stories.
+* Plan to do displaying final list of entrants for Organizer.
+* Plan to do user story for canceling entrants.
+
+Jerry
+* Did 1 user story: uploading event posters, and added View Poster buttons.
+* Fixed a few issues on the GitHub, including QR code off page.
+* Plan to fix issue with QR code not showing, and changing XML to add an ImageView for the poster.
+
+Ahmed
+*Implemented the replacement attendees.
+* Helped with setting up notifications.
+* Fixed issue where Organizer page keeps crashing and the userList not being used in the OrganizerEventFragment.
+* Plan to make calls to send notifications for all notification user stories + tests + fixing extra issues.
+
+Dylan
+* No updates!
+
+### Action Items
+* If an organizer edits facility, it should update the events as well.
+* Fix issues on the Github related to the demo.
+* Removing commented out blocks of code that are not necessary.
+
+### User Stories Planned for next week
+Finishing remaining user stories: notification stories, organizer cancel entrants, organizer view final list of entrants.
