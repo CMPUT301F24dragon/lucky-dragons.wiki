@@ -15,7 +15,7 @@ This storyboard shows the workflow a user would use to sign up to attend an even
 * US 01.06.02 As an entrant I want to be able to be sign up for an event by scanning the QR code
 * US 01.07.01 As an entrant, I want to be identified by my device, so that I don't have to use a username and password
 ### Diagram:
-![User Storyboard 1](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/storyboards/user-story1-updated.png)
+![User Storyboard 1](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/storyboards/us1.png)
 
 ## User Storyboard 2
 This storyboard shows the workflow of a user entering personal information and adding/removing/viewing their profile picture.
@@ -33,13 +33,13 @@ This storyboard shows the workflow of a user accepting/declining an event invita
 ### User Stories Shown:
 * US 01.04.01 As an entrant I want to receive notification when chosen from the waiting list (when I "win" the lottery)
 ### Diagram:
-![User Storyboard 3](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/storyboards/user-storyboard-3.png)
+![User Storyboard 3](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/storyboards/us3.png)
 ## User Storyboard 4
 This storyboard shows a user joining the waitlist for an event and then leaving the waitlist.
 ### User Stories Shown:
 * US 01.01.02 As an entrant, I want to leave the waiting list for a specific event
 ### Diagram:
-![User Storyboard 4](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/storyboards/user-story4-updated.png)
+![User Storyboard 4](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/storyboards/us4.png)
 
 ### User Storyboard 5
 This storyboard shows a user opening the notification that they lost the lottery and later on they get selected when a spot opened up and they open that notification.
