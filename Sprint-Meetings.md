@@ -111,7 +111,7 @@ Jerry
 * Plan to fix issue with QR code not showing, and changing XML to add an ImageView for the poster.
 
 Ahmed
-*Implemented the replacement attendees.
+* Implemented the replacement attendees.
 * Helped with setting up notifications.
 * Fixed issue where Organizer page keeps crashing and the userList not being used in the OrganizerEventFragment.
 * Plan to make calls to send notifications for all notification user stories + tests + fixing extra issues.
