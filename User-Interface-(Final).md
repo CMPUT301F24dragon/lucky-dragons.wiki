@@ -47,7 +47,7 @@ This storyboard shows a user opening the notification that they lost the lottery
 * US 01.05.01 As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up
 * US 01.04.02 As an entrant I want to receive notification of not chosen on the app (when I "lose" the lottery)
 ### Diagram:
-![User Storyboard 5](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/storyboards/user-storyboard-5.png)
+![User Storyboard 5](https://github.com/CMPUT301F24dragon/lucky-dragons/blob/main/doc/ui/storyboards/us5.png)
 
 ## Organizer Storyboard 1
 This storyboard shows the workflow an organizer would use to create a new event.
